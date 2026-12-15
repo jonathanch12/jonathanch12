@@ -56,8 +56,8 @@ I ship full-stack applications with **Next.js, TypeScript, Flask, and PostgreSQL
 ### `04` Connect
 
 [![GitHub](https://img.shields.io/badge/GITHUB-@jonathanch12-222428?style=flat-square&logo=github&logoColor=FF6B00)](https://github.com/jonathanch12)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-PLACEHOLDER-F6F5F2?style=flat-square&labelColor=222428)](#)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-PLACEHOLDER-F6F5F2?style=flat-square&labelColor=222428)](https://www.linkedin.com/in/jonathan-christian-ba3233311/)
+<!-- [![Portfolio](https://img.shields.io/badge/PORTFOLIO-PLACEHOLDER-F6F5F2?style=flat-square&labelColor=222428)](#) -->
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Jonathan_Christian-F6F5F2?style=flat-square&labelColor=222428)](https://www.linkedin.com/in/jonathan-christian-ba3233311/)
 
 <br />
 
