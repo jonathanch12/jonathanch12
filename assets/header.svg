@@ -1,0 +1,237 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 240" width="100%" role="img" aria-labelledby="title desc">
+  <title id="title">Jonathan Christian — AI-Native Software Engineer</title>
+  <desc id="desc">Daylight Telemetry themed GitHub profile header for Jonathan Christian (@jonathanch12), AI-Native Software Engineer, Forward Deployed Engineer, and Full-Stack Developer.</desc>
+
+  <defs>
+    <!-- Warm Alabaster Canvas + 3200K-3800K Warm Diffusion Wash -->
+    <linearGradient id="canvas-base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF9F6" />
+      <stop offset="55%" stop-color="#F6F5F2" />
+      <stop offset="100%" stop-color="#F1EFEA" />
+    </linearGradient>
+
+    <radialGradient id="warm-diffusion" cx="82%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#FF6B00" stop-opacity="0.08" />
+      <stop offset="48%" stop-color="#FF9E44" stop-opacity="0.035" />
+      <stop offset="100%" stop-color="#F6F5F2" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Milky Mist Frosted Panel & Edge-Lit Refraction -->
+    <linearGradient id="milky-mist" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.54" />
+    </linearGradient>
+
+    <linearGradient id="edge-refraction" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="30%" stop-color="#FFFFFF" stop-opacity="0.9" />
+      <stop offset="70%" stop-color="#FF6B00" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Telemetry Scan Tracer -->
+    <linearGradient id="scan-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF6B00" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FF6B00" stop-opacity="0.9" />
+      <stop offset="88%" stop-color="#E62E2D" stop-opacity="1" />
+      <stop offset="100%" stop-color="#E62E2D" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="848" height="238" rx="12" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-variant-numeric: tabular-nums;
+    }
+
+    @keyframes pulse-ring {
+      0% {
+        transform: scale(1);
+        opacity: 0.75;
+      }
+      70% {
+        transform: scale(2.4);
+        opacity: 0;
+      }
+      100% {
+        transform: scale(2.4);
+        opacity: 0;
+      }
+    }
+
+    @keyframes peak-flicker {
+      0%, 42%, 100% {
+        opacity: 0.35;
+      }
+      50%, 66% {
+        opacity: 1;
+      }
+    }
+
+    @keyframes trace-glide {
+      0% {
+        transform: translateX(-160px);
+        opacity: 0;
+      }
+      12% {
+        opacity: 1;
+      }
+      88% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateX(800px);
+        opacity: 0;
+      }
+    }
+
+    .status-pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulse-ring 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    .peak-tick-1 {
+      animation: peak-flicker 3.2s steps(2, end) infinite;
+    }
+
+    .peak-tick-2 {
+      animation: peak-flicker 3.2s steps(2, end) 0.35s infinite;
+    }
+
+    .hairline-tracer {
+      animation: trace-glide 6.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .status-pulse,
+      .peak-tick-1,
+      .peak-tick-2,
+      .hairline-tracer {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <!-- Self-Contained Chassis Frame (Crisp on GitHub Light & Dark Themes) -->
+  <g clip-path="url(#card-clip)">
+    <rect x="1" y="1" width="848" height="238" rx="12" fill="url(#canvas-base)" />
+    <rect x="1" y="1" width="848" height="238" rx="12" fill="url(#warm-diffusion)" />
+
+    <!-- Subtle Architectural Background Grid -->
+    <g stroke="#222428" stroke-opacity="0.045" stroke-width="1">
+      <line x1="180" y1="44" x2="180" y2="196" />
+      <line x1="360" y1="44" x2="360" y2="196" />
+      <line x1="28" y1="120" x2="544" y2="120" />
+    </g>
+
+    <!-- Primary Structural 1px Hairline Rules -->
+    <line x1="28" y1="44" x2="822" y2="44" stroke="#222428" stroke-opacity="0.14" stroke-width="1" />
+    <line x1="554" y1="44" x2="554" y2="196" stroke="#222428" stroke-opacity="0.12" stroke-width="1" />
+    <line x1="28" y1="196" x2="822" y2="196" stroke="#222428" stroke-opacity="0.14" stroke-width="1" />
+
+    <!-- Animated Bottom Telemetry Tracer -->
+    <g clip-path="url(#card-clip)">
+      <rect class="hairline-tracer" x="28" y="195.25" width="120" height="1.5" fill="url(#scan-beam)" />
+    </g>
+
+    <!-- Corner Registration Crosshairs -->
+    <g stroke="#222428" stroke-opacity="0.32" stroke-width="1">
+      <path d="M28 19 V27 M24 23 H32" />
+      <path d="M822 19 V27 M818 23 H826" />
+      <path d="M28 213 V221 M24 217 H32" />
+      <path d="M822 213 V221 M818 217 H826" />
+    </g>
+
+    <!-- Top Telemetry Bar -->
+    <text x="42" y="30" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.8" fill="#222428" fill-opacity="0.62">
+      ID // @JONATHANCH12 · JAKARTA, ID
+    </text>
+
+    <!-- Live Status Indicator -->
+    <circle class="status-pulse" cx="626" cy="26" r="4" fill="none" stroke="#FF6B00" stroke-width="1.5" />
+    <circle cx="626" cy="26" r="3.5" fill="#FF6B00" />
+    <text x="814" y="30" text-anchor="end" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#222428">
+      STATUS: OPEN TO ROLES
+    </text>
+
+    <!-- Left Zone: Kinetic Badging & Hero Identity -->
+    <g transform="translate(36, 70)">
+      <!-- Skewed Motorsport Accent Tag (-8deg) -->
+      <g transform="skewX(-8)">
+        <rect x="0" y="0" width="24" height="6" rx="1" fill="#FF6B00" />
+        <rect x="27" y="0" width="7" height="6" rx="1" fill="#E62E2D" />
+      </g>
+      <text x="44" y="6.5" class="mono" font-size="11" font-weight="600" letter-spacing="2" fill="#222428" fill-opacity="0.72">
+        AI-NATIVE SOFTWARE ENGINEER
+      </text>
+    </g>
+
+    <text x="36" y="128" class="sans" font-size="38" font-weight="800" letter-spacing="-0.8" fill="#222428">
+      JONATHAN CHRISTIAN
+    </text>
+
+    <text x="36" y="158" class="sans" font-size="14.5" font-weight="500" letter-spacing="0.2" fill="#222428" fill-opacity="0.78">
+      Forward Deployed · Full-Stack Developer · Programming Mentor
+    </text>
+
+    <!-- Right Zone: Milky Mist Frosted Telemetry Panel -->
+    <g>
+      <rect x="572" y="58" width="248" height="124" rx="8" fill="url(#milky-mist)" stroke="#222428" stroke-opacity="0.12" stroke-width="1" />
+      <!-- Top Edge-Lit Refraction Line -->
+      <line x1="582" y1="58.5" x2="810" y2="58.5" stroke="url(#edge-refraction)" stroke-width="1" />
+
+      <!-- Panel Rows -->
+      <text x="588" y="83" class="mono" font-size="10" font-weight="600" letter-spacing="1.4" fill="#222428" fill-opacity="0.52">STACK</text>
+      <text x="804" y="83" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#222428">Next.js · Flask · TS · Py</text>
+
+      <line x1="588" y1="93" x2="804" y2="93" stroke="#222428" stroke-opacity="0.08" stroke-width="1" />
+
+      <text x="588" y="110" class="mono" font-size="10" font-weight="600" letter-spacing="1.4" fill="#222428" fill-opacity="0.52">FOCUS</text>
+      <text x="804" y="110" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#222428">AI-Native &amp; LLM Apps</text>
+
+      <line x1="588" y1="120" x2="804" y2="120" stroke="#222428" stroke-opacity="0.08" stroke-width="1" />
+
+      <text x="588" y="137" class="mono" font-size="10" font-weight="600" letter-spacing="1.4" fill="#222428" fill-opacity="0.52">BASE</text>
+      <text x="804" y="137" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#222428">BINUS CS · RevoU FSSE</text>
+
+      <!-- Tachometer Micro-Tick Gauge (Skewed -8deg) -->
+      <g transform="translate(588, 154) skewX(-8)">
+        <rect x="0"   y="0" width="8" height="12" rx="1" fill="#222428" fill-opacity="0.20" />
+        <rect x="12"  y="0" width="8" height="12" rx="1" fill="#222428" fill-opacity="0.28" />
+        <rect x="24"  y="0" width="8" height="12" rx="1" fill="#222428" fill-opacity="0.36" />
+        <rect x="36"  y="0" width="8" height="12" rx="1" fill="#222428" fill-opacity="0.45" />
+        <rect x="48"  y="0" width="8" height="12" rx="1" fill="#222428" fill-opacity="0.55" />
+        <rect x="60"  y="0" width="8" height="12" rx="1" fill="#222428" fill-opacity="0.65" />
+        <rect x="72"  y="0" width="8" height="12" rx="1" fill="#222428" fill-opacity="0.75" />
+        <rect x="84"  y="0" width="8" height="12" rx="1" fill="#222428" fill-opacity="0.85" />
+        <rect x="96"  y="0" width="8" height="12" rx="1" fill="#222428" fill-opacity="0.92" />
+        <rect x="108" y="0" width="8" height="12" rx="1" fill="#222428" />
+        <rect x="120" y="0" width="8" height="12" rx="1" fill="#FF6B00" fill-opacity="0.85" />
+        <rect x="132" y="0" width="8" height="12" rx="1" fill="#FF6B00" />
+        <rect x="144" y="0" width="8" height="12" rx="1" fill="#FF6B00" />
+        <rect class="peak-tick-1" x="156" y="0" width="8" height="12" rx="1" fill="#E62E2D" />
+        <rect class="peak-tick-2" x="168" y="0" width="8" height="12" rx="1" fill="#E62E2D" />
+      </g>
+      <text x="804" y="164" text-anchor="end" class="mono" font-size="9" font-weight="700" letter-spacing="0.8" fill="#E62E2D">MAX</text>
+    </g>
+
+    <!-- Bottom Telemetry Strip -->
+    <text x="42" y="217" class="mono" font-size="10" font-weight="500" letter-spacing="1.6" fill="#222428" fill-opacity="0.54">
+      TELEMETRY // DAYLIGHT SPEC
+    </text>
+    <text x="814" y="217" text-anchor="end" class="mono" font-size="10" font-weight="600" letter-spacing="1.6" fill="#222428" fill-opacity="0.54">
+      01 // PLAN · BUILD · REVIEW · SHIP
+    </text>
+  </g>
+
+  <!-- Crisp Outer Chassis Border -->
+  <rect x="1" y="1" width="848" height="238" rx="12" fill="none" stroke="#222428" stroke-opacity="0.18" stroke-width="1.5" />
+</svg>
